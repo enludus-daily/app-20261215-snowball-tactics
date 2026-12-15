@@ -54,8 +54,6 @@ struct BattleView: View {
     @Bindable var model: BattleModel
     @State private var recorded = false
     @State private var newBest = false
-    /// 縦に余裕がある画面（普通の iPhone）だけ、技の説明を盤の下に出す（Duo の外側は低いので出さない）
-    @State private var tall = false
 
     var body: some View {
         ZStack {
@@ -78,6 +76,9 @@ struct BattleView: View {
                 }
                 .padding(Theme.gapL)
             } else {
+                GeometryReader { proxy in
+                    // 縦に余裕がある画面（普通の iPhone）だけ、技の説明を盤の下に出す（Duo の外側は低いので出さない）
+                    let tall = proxy.size.height > 700
                 VStack(spacing: Theme.gapS) {
                     header
                     board
@@ -97,14 +98,8 @@ struct BattleView: View {
                         .padding(.horizontal, Theme.gapM)
                         .padding(.bottom, 4)
                 }
+                }
             }
-            GeometryReader { proxy in
-                Color.clear
-                    .onAppear { tall = proxy.size.height > 760 }
-                    .onChange(of: proxy.size.height) { _, h in tall = h > 760 }
-            }
-            .ignoresSafeArea()
-            .allowsHitTesting(false)
             if model.finished {
                 ResultOverlay(model: model, newBest: newBest)
                     .transition(.opacity.combined(with: .scale(scale: 0.96)))
