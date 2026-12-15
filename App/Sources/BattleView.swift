@@ -257,7 +257,7 @@ struct BattleView: View {
                     .opacity(0.85)
             }
             .foregroundStyle(isSel ? Color.white : (resting || done ? Theme.inkSoft : Theme.ink))
-            .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 64)
+            .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 76)
             .snowSlab(isSel ? hat.main : (resting || done ? Theme.snowShade : Theme.snowLit))
             .scaleEffect(isSel ? 1.03 : 1)
             .animation(.spring(response: 0.3, dampingFraction: 0.7), value: isSel)
@@ -277,7 +277,7 @@ struct BattleView: View {
             Label(label, systemImage: icon)
                 .font(Theme.label(15, weight: .bold))
                 .foregroundStyle(on ? Color.white : Theme.ink)
-                .frame(maxWidth: .infinity, minHeight: 40, maxHeight: 54)
+                .frame(maxWidth: .infinity, minHeight: 40, maxHeight: 60)
                 .snowSlab(on ? Theme.skyDeep : Theme.snowLit)
         }
         .buttonStyle(PressStyle())
@@ -298,7 +298,7 @@ struct BattleView: View {
             Image(systemName: icon)
                 .font(.system(size: 22, weight: .heavy))
                 .foregroundStyle(ok ? Theme.ink : Theme.snowDeep)
-                .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 64)
+                .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 76)
                 .snowSlab(ok ? Theme.snowLit : Theme.snowShade)
         }
         .buttonStyle(PressStyle())
