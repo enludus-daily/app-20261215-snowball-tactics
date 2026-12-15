@@ -260,11 +260,13 @@ struct ProgressTests {
             for a in turn { s = s.applying(a)! }
             s = s.endingTurn().0
         }
-        #expect(p.record(stageID: 1, isDaily: false, result: s, downedNow: 2, day: 10))
+        let first = p.record(stageID: 1, isDaily: false, result: s, downedNow: 2, day: 10)
+        #expect(first)
         #expect(p.isUnlocked(2))
         #expect(p.best[1] == 3)
         #expect(p.nextBattle(count: 30) == 2)
-        #expect(!p.record(stageID: 1, isDaily: false, result: s, downedNow: 0, day: 10))
+        let again = p.record(stageID: 1, isDaily: false, result: s, downedNow: 0, day: 10)
+        #expect(!again)
     }
 
     @Test func streakCountsConsecutiveDailyWins() {
@@ -279,7 +281,8 @@ struct ProgressTests {
         var p = Progress()
         var s = Stage(id: 1, rows: ["E.....", "......", "F.....", "......", "TPB...", "......"]).initial()
         s = s.endingTurn().0
-        #expect(!p.record(stageID: 1, isDaily: false, result: s, downedNow: 0, day: 1))
+        let improved = p.record(stageID: 1, isDaily: false, result: s, downedNow: 0, day: 1)
+        #expect(!improved)
         #expect(p.best[1] == nil)
     }
 }
