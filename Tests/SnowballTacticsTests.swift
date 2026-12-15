@@ -198,8 +198,8 @@ enum Bots {
                 let acts = s.actions().filter { $0.kid == k }
                 guard !acts.isEmpty else { continue }
                 if k == .thrower {
-                    let throws = acts.filter { $0.kind == .skill }
-                    if let t = throws.randomElement(using: &rng) { s = s.applying(t)!; continue }
+                    let shots = acts.filter { $0.kind == .skill }
+                    if let t = shots.randomElement(using: &rng) { s = s.applying(t)!; continue }
                 }
                 if Double.random(in: 0..<1, using: &rng) < 0.3 { continue }
                 s = s.applying(acts.randomElement(using: &rng)!)!
