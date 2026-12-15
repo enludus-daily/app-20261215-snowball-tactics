@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
+      "productId": "com.enludus.daily.037.pro",
       "referenceName": "Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、11〜30 戦（20 戦）・1 戦に 1 回の「1 手番まきもどす」・帽子の色 4 つが使えます。課金の画面はホームの「11〜30 は Pro」か、設定 > Pro について から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "ゆきがっせん作戦 Pro",
+          "description": "20 戦の追加・まきもどし・帽子の色 4 つ"
+        },
+        {
+          "locale": "en-US",
+          "name": "Snowball Tactics Pro",
+          "description": "20 more battles, turn rewind, 4 hat colors"
+        }
       ]
     }
   ]

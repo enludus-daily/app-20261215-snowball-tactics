@@ -1,42 +1,1102 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で買う（1 回だけ）": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Buy for %@ (one time)"
           }
         }
       }
     },
-    "リセット": {
+    "1 手番まきもどす": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Rewind 1 turn"
           }
         }
       }
     },
-    "1 たす": {
+    "11〜30 は Pro": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "11–30 are Pro"
           }
         }
       }
     },
-    "回数 %lld": {
+    "3 人で、旗を守る": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "Three kids guard the flag"
+          }
+        }
+      }
+    },
+    "30 の陣地": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 Snow Forts"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro をもどしました。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro restored."
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "¥480 で買う（1 回だけ）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy for ¥480 (one time)"
+          }
+        }
+      }
+    },
+    "あと 20 の陣地（11〜30 戦）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 more forts (battles 11–30)"
+          }
+        }
+      }
+    },
+    "いまは App Store につながりません。少しあとでもう一度。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't reach the App Store right now. Please try again soon."
+          }
+        }
+      }
+    },
+    "となりに雪の壁を作る。壁は雪玉を 1 回止める": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Builds a snow wall next to them. A wall stops one snowball."
+          }
+        }
+      }
+    },
+    "となりの相手を 1 マス押す。壁を押すと転がって列ごと倒す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shoves a neighbor 1 tile. Shove a wall and it rolls, bowling over a whole line."
+          }
+        }
+      }
+    },
+    "とばす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "はじめの案内をもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the intro again"
+          }
+        }
+      }
+    },
+    "ぶどう色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grape"
+          }
+        }
+      }
+    },
+    "ほか": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        }
+      }
+    },
+    "まだ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        }
+      }
+    },
+    "まっすぐ投げて、はじめの相手を 1 マス押し出す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Throws straight; the first kid hit is knocked back 1 tile."
+          }
+        }
+      }
+    },
+    "みかん色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangerine"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Again"
+          }
+        }
+      }
+    },
+    "もちこたえた！": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Held the flag!"
+          }
+        }
+      }
+    },
+    "もどす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "もどせる購入は見つかりませんでした。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore."
+          }
+        }
+      }
+    },
+    "もどる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "もみの緑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir green"
+          }
+        }
+      }
+    },
+    "ゆきがっせん作戦": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowball Tactics"
+          }
+        }
+      }
+    },
+    "ゆきがっせん作戦 Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowball Tactics Pro"
+          }
+        }
+      }
+    },
+    "上へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up"
+          }
+        }
+      }
+    },
+    "下へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Down"
+          }
+        }
+      }
+    },
+    "予告を読んで、旗を守りぬけ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read their throws. Guard the flag."
+          }
+        }
+      }
+    },
+    "今日から続けよう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start a streak today"
+          }
+        }
+      }
+    },
+    "今日の一戦": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Battle"
+          }
+        }
+      }
+    },
+    "今日の一戦と 1〜10 戦は、ずっと無料。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Battle and battles 1–10 are free forever."
+          }
+        }
+      }
+    },
+    "休み": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resting"
+          }
+        }
+      }
+    },
+    "作る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
+        }
+      }
+    },
+    "作る子": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Builder"
+          }
+        }
+      }
+    },
+    "倒した": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knocked out"
+          }
+        }
+      }
+    },
+    "冬休みを、もっと長く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make winter break last longer"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "勝った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wins"
+          }
+        }
+      }
+    },
+    "右へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "味方が一度も当たらない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nobody on your team gets hit"
+          }
+        }
+      }
+    },
+    "味方に当たる弧（1 手番休み）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hits your kid (rests 1 turn)"
+          }
+        }
+      }
+    },
+    "左へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "帽子の色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hat color"
+          }
+        }
+      }
+    },
+    "帽子の色 4 つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 hat colors"
+          }
+        }
+      }
+    },
+    "当たった子は 1 手番お休み": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A hit kid sits out 1 turn"
+          }
+        }
+      }
+    },
+    "当て合い": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friendly fire"
+          }
+        }
+      }
+    },
+    "当て合い！ 相手どうしで %lld 人": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friendly fire! %lld down by their own team"
+          }
+        }
+      }
+    },
+    "手番 %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn %lld/%lld"
+          }
+        }
+      }
+    },
+    "手番を終える": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End Turn"
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "技": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skill"
+          }
+        }
+      }
+    },
+    "投げる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Throw"
+          }
+        }
+      }
+    },
+    "投げる子": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thrower"
+          }
+        }
+      }
+    },
+    "投げる子は当てた相手を 1 マス押し出す。押す子は相手を押し、雪の壁を押すと転がって列ごと倒す。作る子は雪の壁を作る。1 手番に 1 人 1 回ずつ。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Thrower knocks a kid back 1 tile. The Shover pushes kids, and a pushed wall rolls through a whole line. The Builder makes snow walls. Each kid acts once per turn."
+          }
+        }
+      }
+    },
+    "押す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shove"
+          }
+        }
+      }
+    },
+    "押す子": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shover"
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "旗が無傷": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flag untouched"
+          }
+        }
+      }
+    },
+    "旗に当たった": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The flag got hit"
+          }
+        }
+      }
+    },
+    "旗に当たった… もどしてやり直そう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flag hit… go back and try again"
+          }
+        }
+      }
+    },
+    "旗に当たる弧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hits the flag"
+          }
+        }
+      }
+    },
+    "旗は守れている。手番を終えても大丈夫": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flag is safe. OK to end the turn"
+          }
+        }
+      }
+    },
+    "旗をねらう相手 %lld 人": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld aiming at the flag"
+          }
+        }
+      }
+    },
+    "星を 1 つ取るたびに、雪だるまが 1 体ふえます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every star you earn adds a snowman."
+          }
+        }
+      }
+    },
+    "最後の手番へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry last turn"
+          }
+        }
+      }
+    },
+    "最後の手番を終える": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End Final Turn"
+          }
+        }
+      }
+    },
+    "校庭の雪だるま": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schoolyard Snowmen"
+          }
+        }
+      }
+    },
+    "校庭へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schoolyard"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "歩く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walk"
+          }
+        }
+      }
+    },
+    "毎日かわる校庭。相手 %lld 人": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A new yard every day. %lld rivals"
+          }
+        }
+      }
+    },
+    "消すと、相手の向きだけを読んで遊べます（上級者向け）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off to read only which way they face (for experts)."
+          }
+        }
+      }
+    },
+    "済み": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "相手 %lld 人": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld rivals left"
+          }
+        }
+      }
+    },
+    "相手が投げたあとでも、手番の始めにもどせる（1 戦に 1 回）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Even after they throw, jump back to the start of the turn (once per battle)."
+          }
+        }
+      }
+    },
+    "相手が投げている…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incoming…"
+          }
+        }
+      }
+    },
+    "相手どうしに当たる弧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hits one of their own"
+          }
+        }
+      }
+    },
+    "相手どうしに当てさせろ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make them hit each other"
+          }
+        }
+      }
+    },
+    "相手どうしの当て合いを読まないと星 3 が取れない戦（4 人の相手も）。どの戦も、解き手で星 3 が取れると確かめてある。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battles where 3 stars take friendly fire—some with 4 rivals. Every one is solver-checked for 3 stars."
+          }
+        }
+      }
+    },
+    "相手の予告の弧を見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show their throw arcs"
+          }
+        }
+      }
+    },
+    "相手は、投げる先を先に見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They show you where they'll throw"
+          }
+        }
+      }
+    },
+    "相手を全員倒した！": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All rivals out!"
+          }
+        }
+      }
+    },
+    "相手を全員倒す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knock out every rival"
+          }
+        }
+      }
+    },
+    "相手を押して向きをずらせば、雪玉は相手に当たる。当たった味方は 1 手番休むだけ。旗に当たっても、最後の手番からやり直せる。記録はこの iPhone の中だけ。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shove a rival out of line and the snowball hits their teammate. A hit kid only sits out a turn, and if the flag gets hit, retry the last turn. Your records stay on this iPhone."
+          }
+        }
+      }
+    },
+    "第 %lld 戦": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battle %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 戦、星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battle %lld, %lld stars"
+          }
+        }
+      }
+    },
+    "第 %lld 戦へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battle %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 戦へ（Pro）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battle %lld (Pro)"
+          }
+        }
+      }
+    },
+    "第 1 戦から。勝つと次の陣地が開きます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start at Battle 1. Each win opens the next fort."
+          }
+        }
+      }
+    },
+    "第 1 戦へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To Battle 1"
+          }
+        }
+      }
+    },
+    "続けて %lld 日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day streak"
+          }
+        }
+      }
+    },
+    "自己ベスト！": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New best!"
+          }
+        }
+      }
+    },
+    "見え方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display"
+          }
+        }
+      }
+    },
+    "見方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the arcs"
+          }
+        }
+      }
+    },
+    "記録は、この iPhone の中だけに保存します。外へ送りません。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records are saved only on this iPhone and never sent anywhere."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "買い切り。月ごとの支払いはありません。家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No subscription. Works with Family Sharing."
+          }
+        }
+      }
+    },
+    "買えませんでした。もう一度お試しください。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchases"
+          }
+        }
+      }
+    },
+    "赤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        }
+      }
+    },
+    "赤のほかに、もみの緑・みかん色・ぶどう色。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir green, tangerine and grape, on top of red."
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "雪だるま %lld 体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld snowmen"
+          }
+        }
+      }
+    },
+    "雪の壁で止まる弧（壁はくずれる）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped by a wall (the wall crumbles)"
+          }
+        }
+      }
+    },
+    "雪の校庭。手番 %lld/%lld。相手 %lld 人。旗をねらう相手 %lld 人。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snowy schoolyard. Turn %lld of %lld. %lld rivals. %lld aiming at the flag."
+          }
+        }
+      }
+    },
+    "青い帽子の子から伸びる弧が、次に投げる先。オレンジの弧は旗に当たる。こちらが動いてから、相手が予告どおりに投げる。5 手番もちこたえれば勝ち。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each arc from a blue-hat kid shows their next throw. Orange arcs hit your flag. You move first, then they throw exactly as shown. Hold out for 5 turns to win."
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & Haptics"
           }
         }
       }

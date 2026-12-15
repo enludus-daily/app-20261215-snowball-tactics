@@ -1,0 +1,21 @@
+{
+  "identifier" : "B3E1C0DE-0037-4BE1-A000-000000000037",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : true,
+      "internalID" : "6743200037",
+      "localizations" : [
+        { "description" : "20 戦の追加・まきもどし・帽子の色 4 つ", "displayName" : "ゆきがっせん作戦 Pro", "locale" : "ja" },
+        { "description" : "20 more battles, turn rewind, 4 hat colors", "displayName" : "Snowball Tactics Pro", "locale" : "en_US" }
+      ],
+      "productID" : "com.enludus.daily.037.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "ja", "_storefront" : "JPN", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}
