@@ -41,6 +41,16 @@
         }
       }
     },
+    "3 人とも動いた。弧を見て、手番を終えよう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All three have acted. Check the arcs, then end the turn."
+          }
+        }
+      }
+    },
     "30 の陣地": {
       "localizations": {
         "en": {
@@ -727,6 +737,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Walk"
+          }
+        }
+      }
+    },
+    "歩く：となりの空いたマスへ 1 マス": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walk: step 1 tile to an empty neighbor."
           }
         }
       }

@@ -95,15 +95,16 @@ struct SnowSlab: ViewModifier {
     var fill: Color = Theme.snowLit
     var radius: CGFloat = Theme.radiusM
     func body(content: Content) -> some View {
+        // 手前に札の色、その後ろに 3pt 下げた影（background は後に付けたものほど奥）
         content
+            .background(
+                RoundedRectangle(cornerRadius: radius, style: .continuous)
+                    .fill(fill)
+            )
             .background(
                 RoundedRectangle(cornerRadius: radius, style: .continuous)
                     .fill(Theme.snowShadow)
                     .offset(y: 3)
-            )
-            .background(
-                RoundedRectangle(cornerRadius: radius, style: .continuous)
-                    .fill(fill)
             )
     }
 }

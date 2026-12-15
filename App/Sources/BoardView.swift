@@ -170,8 +170,11 @@ enum Painter {
     }
     /// 弧の上の点（画面の上にふくらむ放物線）
     static func arcPoint(_ a: CGPoint, _ b: CGPoint, lift: CGFloat, t: Double) -> CGPoint {
-        let x = lerp(a.x, b.x, t)
-        let y = lerp(a.y, b.y, t) - lift * CGFloat(4 * t * (1 - t))
+        let bump = CGFloat(4 * t * (1 - t))
+        // 縦に投げるときは、横にもふくらませて弧に見せる（斜め上からの視点）
+        let side = abs(b.x - a.x) < 1 ? lift * 0.45 * bump : 0
+        let x = lerp(a.x, b.x, t) + side
+        let y = lerp(a.y, b.y, t) - (abs(b.x - a.x) < 1 ? lift * 0.15 : lift) * bump
         return CGPoint(x: x, y: y)
     }
 

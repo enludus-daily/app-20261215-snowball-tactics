@@ -54,6 +54,8 @@ struct BattleView: View {
     @Bindable var model: BattleModel
     @State private var recorded = false
     @State private var newBest = false
+    /// 縦に余裕がある画面（普通の iPhone）だけ、技の説明を盤の下に出す（Duo の外側は低いので出さない）
+    @State private var tall = false
 
     var body: some View {
         ZStack {
@@ -82,6 +84,10 @@ struct BattleView: View {
                         .padding(.horizontal, 10)
                     status
                         .padding(.horizontal, Theme.gapM)
+                    if tall {
+                        skillHint
+                            .padding(.horizontal, Theme.gapM)
+                    }
                     Spacer(minLength: 0)
                     controls
                         .padding(.horizontal, Theme.gapM)
@@ -92,6 +98,13 @@ struct BattleView: View {
                         .padding(.bottom, 4)
                 }
             }
+            GeometryReader { proxy in
+                Color.clear
+                    .onAppear { tall = proxy.size.height > 760 }
+                    .onChange(of: proxy.size.height) { _, h in tall = h > 760 }
+            }
+            .ignoresSafeArea()
+            .allowsHitTesting(false)
             if model.finished {
                 ResultOverlay(model: model, newBest: newBest)
                     .transition(.opacity.combined(with: .scale(scale: 0.96)))
@@ -180,6 +193,28 @@ struct BattleView: View {
         }
     }
 
+    /// 選んでいる子の技の説明（盤と操作の間。何をすればよいかの一文）
+    private var skillHint: some View {
+        HStack(alignment: .top, spacing: Theme.gapS) {
+            if let k = model.selected {
+                Text(k.name).font(Theme.banner(16)).foregroundStyle(Theme.hat(app.hat).main)
+                Text(model.mode == .move ? "歩く：となりの空いたマスへ 1 マス" : k.skillHint)
+                    .font(Theme.label(13, weight: .medium))
+                    .foregroundStyle(Theme.inkSoft)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text("3 人とも動いた。弧を見て、手番を終えよう")
+                    .font(Theme.label(13, weight: .medium))
+                    .foregroundStyle(Theme.inkSoft)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, Theme.gapM)
+        .padding(.vertical, 10)
+        .frame(maxWidth: .infinity, minHeight: 56, alignment: .topLeading)
+        .snowSlab(Theme.snow)
+    }
+
     private var legend: some View {
         VStack(alignment: .leading, spacing: Theme.gapS) {
             Text("見方").font(Theme.banner(18)).foregroundStyle(Theme.ink)
@@ -234,7 +269,7 @@ struct BattleView: View {
                     .opacity(0.85)
             }
             .foregroundStyle(isSel ? Color.white : (resting || done ? Theme.inkSoft : Theme.ink))
-            .frame(maxWidth: .infinity, minHeight: 46)
+            .frame(maxWidth: .infinity, minHeight: 52)
             .snowSlab(isSel ? hat.main : (resting || done ? Theme.snowShade : Theme.snowLit))
             .scaleEffect(isSel ? 1.03 : 1)
             .animation(.spring(response: 0.3, dampingFraction: 0.7), value: isSel)
@@ -254,7 +289,7 @@ struct BattleView: View {
             Label(label, systemImage: icon)
                 .font(Theme.label(15, weight: .bold))
                 .foregroundStyle(on ? Color.white : Theme.ink)
-                .frame(maxWidth: .infinity, minHeight: 40)
+                .frame(maxWidth: .infinity, minHeight: 46)
                 .snowSlab(on ? Theme.skyDeep : Theme.snowLit)
         }
         .buttonStyle(PressStyle())
@@ -273,9 +308,9 @@ struct BattleView: View {
         let ok = model.legal(d)
         return Button { model.act(d) } label: {
             Image(systemName: icon)
-                .font(.system(size: 20, weight: .heavy))
+                .font(.system(size: 22, weight: .heavy))
                 .foregroundStyle(ok ? Theme.ink : Theme.snowDeep)
-                .frame(maxWidth: .infinity, minHeight: 46)
+                .frame(maxWidth: .infinity, minHeight: 54)
                 .snowSlab(ok ? Theme.snowLit : Theme.snowShade)
         }
         .buttonStyle(PressStyle())

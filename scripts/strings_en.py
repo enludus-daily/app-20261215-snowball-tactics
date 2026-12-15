@@ -112,4 +112,6 @@ EN = {
     "雪の校庭。手番 %lld/%lld。相手 %lld 人。旗をねらう相手 %lld 人。": "Snowy schoolyard. Turn %lld of %lld. %lld rivals. %lld aiming at the flag.",
     "青い帽子の子から伸びる弧が、次に投げる先。オレンジの弧は旗に当たる。こちらが動いてから、相手が予告どおりに投げる。5 手番もちこたえれば勝ち。": "Each arc from a blue-hat kid shows their next throw. Orange arcs hit your flag. You move first, then they throw exactly as shown. Hold out for 5 turns to win.",
     "音と振動": "Sound & Haptics",
+    "歩く：となりの空いたマスへ 1 マス": "Walk: step 1 tile to an empty neighbor.",
+    "3 人とも動いた。弧を見て、手番を終えよう": "All three have acted. Check the arcs, then end the turn.",
 }
