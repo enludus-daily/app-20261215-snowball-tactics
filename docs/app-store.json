@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "ゆきがっせん作戦",
+  "subtitle": "投げる先が見える雪合戦パズル",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
   "supportUrl": "https://github.com/enludus-daily/app-20261215-snowball-tactics/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261215-snowball-tactics/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "雪合戦,タクティクス,ターン制,戦略,パズル,詰め,雪,冬,校庭,旗,予告,読み合い,脳トレ,オフライン,シミュレーション",
+  "promotionalText": "相手の子どもたちは、次に投げる先を矢印で見せてくる。雪の壁を作り、相手を押し、雪玉を転がして、旗を 5 手番守りぬけ。相手どうしに当てさせたら気持ちいい。",
+  "description": "昼の雪の校庭で、雪合戦。相手の子どもたちは、次に雪玉を投げる先を弧の矢印で見せてきます。こちらが動いてから、相手は予告どおりに投げる。5 手番、旗に当てさせなければ勝ちです。\n\n■ 3 人で旗を守る\n・投げる子：まっすぐ投げて、はじめに当たった相手を 1 マス押し出す（外へ出たら退場）\n・押す子：となりの相手を 1 マス押す。雪の壁を押すと雪玉になって転がり、通り道の相手を列ごと倒す\n・作る子：となりに雪の壁を作る。壁は雪玉を 1 回止めて、くずれる\n1 手番に 1 人 1 回ずつ。動かす順番も作戦のうち。\n\n■ 予告を読んで、ずらす\n相手は旗と同じ列にそろい、旗の方を向いて投げてきます。押して向きの先をずらせば、雪玉は相手の仲間に当たる。オレンジの弧は旗に、赤は味方に、青は相手どうしに当たる印。動かすたびに弧が変わるので、手番を終える前に結果が読めます。\n\n■ 星 3 つ\n「旗が無傷」「味方が一度も当たらない」「相手を全員倒す」。どの戦も、解き手で星 3 が取れると確かめてあります。11 戦目からは、相手どうしの当て合いを読まないと星 3 が取れません。\n\n■ 当たっても、だいじょうぶ\n当たった味方は 1 手番休むだけ。旗に当たっても、最後の手番からすぐにやり直せます。手番の中の手は何度でも「もどす」。\n\n■ 毎日かわる「今日の一戦」\n毎日ちがう校庭で 1 戦。続けた日数がのびていきます。星を取るたびに校庭の雪だるまがふえます。\n\n■ 無料と Pro\n1〜10 戦と今日の一戦は、ずっと無料。Pro（買い切り）で 11〜30 戦、1 戦に 1 回の「1 手番まきもどす」、帽子の色 4 つ。\n\nアカウント・広告・解析はありません。記録はこの端末の中だけに残ります。",
+  "whatToTest": "第 1 戦を遊び、弧の色（旗・味方・相手どうし・壁）が手を打つたびに変わるか。手番を終えると相手が予告どおりに投げるか。旗に当たったとき「最後の手番へ」で戻れるか。今日の一戦。11 戦目以降・まきもどす（お試し 1 回のあと）・帽子の色で Pro の画面が出るか。サンドボックスで購入と復元。英語の画面。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Snowball Tactics",
+    "subtitle": "Read the throws, hold the flag",
+    "keywords": "snowball,tactics,turn based,strategy,puzzle,snow,winter,fight,flag,defense,logic,offline",
+    "promotionalText": "The rival kids show you exactly where they'll throw next. Build snow walls, shove them out of line, roll giant snowballs—and hold the flag for 5 turns.",
+    "description": "A snowball fight in a sunny, snowy schoolyard. The rival kids show you where they'll throw next with arcing arrows. You move first, then they throw exactly as shown. Keep the flag clean for 5 turns and you win.\n\nTHREE KIDS, ONE FLAG\n- Thrower: throws straight; the first rival hit is knocked back a tile (off the yard means out).\n- Shover: shoves a neighbor a tile. Shove a snow wall and it rolls as a giant snowball, bowling over a whole line.\n- Builder: builds a snow wall next to them. A wall stops one snowball, then crumbles.\nEach kid acts once per turn, in any order you like.\n\nREAD IT, THEN BEND IT\nRivals line up with your flag and aim at it. Push one out of line and their snowball hits a teammate instead. Orange arcs hit your flag, red hit your kids, blue hit their own team. Every move updates the arcs, so you can see the outcome before you end the turn.\n\nTHREE STARS\nFlag untouched, nobody on your team hit, every rival knocked out. Every battle is solver-checked for 3 stars, and from Battle 11, 3 stars need friendly fire.\n\nGETTING HIT IS OK\nA hit kid just sits out a turn. If the flag gets hit, retry the last turn instantly. Undo moves within a turn as often as you like.\n\nTODAY'S BATTLE\nA new schoolyard every day, plus a streak. Every star adds a snowman to your yard.\n\nFREE AND PRO\nBattles 1–10 and Today's Battle are always free. Pro (one-time purchase) adds Battles 11–30, a once-per-battle turn rewind, and 4 hat colors.\n\nNo accounts, ads, or analytics. Your records stay on this device."
   }
 }
