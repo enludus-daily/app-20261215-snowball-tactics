@@ -68,6 +68,7 @@ struct BattleView: View {
                     VStack(spacing: Theme.gapM) {
                         status
                         legend
+                        skillHint
                         Spacer(minLength: 0)
                         controls
                         bottomBar
@@ -76,19 +77,12 @@ struct BattleView: View {
                 }
                 .padding(Theme.gapL)
             } else {
-                GeometryReader { proxy in
-                    // 縦に余裕がある画面（普通の iPhone）だけ、技の説明を盤の下に出す（Duo の外側は低いので出さない）
-                    let tall = proxy.size.height > 700
                 VStack(spacing: Theme.gapS) {
                     header
                     board
                         .padding(.horizontal, 10)
                     status
                         .padding(.horizontal, Theme.gapM)
-                    if tall {
-                        skillHint
-                            .padding(.horizontal, Theme.gapM)
-                    }
                     Spacer(minLength: 0)
                     controls
                         .padding(.horizontal, Theme.gapM)
@@ -97,7 +91,6 @@ struct BattleView: View {
                     bottomBar
                         .padding(.horizontal, Theme.gapM)
                         .padding(.bottom, 4)
-                }
                 }
             }
             if model.finished {
@@ -264,7 +257,7 @@ struct BattleView: View {
                     .opacity(0.85)
             }
             .foregroundStyle(isSel ? Color.white : (resting || done ? Theme.inkSoft : Theme.ink))
-            .frame(maxWidth: .infinity, minHeight: 52)
+            .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 64)
             .snowSlab(isSel ? hat.main : (resting || done ? Theme.snowShade : Theme.snowLit))
             .scaleEffect(isSel ? 1.03 : 1)
             .animation(.spring(response: 0.3, dampingFraction: 0.7), value: isSel)
@@ -284,7 +277,7 @@ struct BattleView: View {
             Label(label, systemImage: icon)
                 .font(Theme.label(15, weight: .bold))
                 .foregroundStyle(on ? Color.white : Theme.ink)
-                .frame(maxWidth: .infinity, minHeight: 46)
+                .frame(maxWidth: .infinity, minHeight: 40, maxHeight: 54)
                 .snowSlab(on ? Theme.skyDeep : Theme.snowLit)
         }
         .buttonStyle(PressStyle())
@@ -305,7 +298,7 @@ struct BattleView: View {
             Image(systemName: icon)
                 .font(.system(size: 22, weight: .heavy))
                 .foregroundStyle(ok ? Theme.ink : Theme.snowDeep)
-                .frame(maxWidth: .infinity, minHeight: 54)
+                .frame(maxWidth: .infinity, minHeight: 46, maxHeight: 64)
                 .snowSlab(ok ? Theme.snowLit : Theme.snowShade)
         }
         .buttonStyle(PressStyle())
